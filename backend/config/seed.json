@@ -1,0 +1,479 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Agriculture Marketplace Farms",
+    "Agriculture Marketplace Crops",
+    "Agriculture Marketplace Input Usage",
+    "Agriculture Marketplace Equipment",
+    "Agriculture Marketplace Yield Reports"
+  ],
+  "departments": [
+    "Farm Admin",
+    "Field Officer",
+    "Farmer",
+    "Supply Coordinator"
+  ],
+  "records": [
+    {
+      "title": "Agriculture Marketplace Irrigation Schedule",
+      "description": "Farm Code: AMF-2026-0001 | Name: Aarav Sharma | Category: Agriculture Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Agriculture Marketplace Soil Test Report",
+      "description": "Farm Code: AMF-2026-0002 | Name: Diya Patel | Category: Agriculture Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Agriculture Marketplace Dairy Batch",
+      "description": "Farm Code: AMF-2026-0003 | Name: Rohan Mehta | Category: Agriculture Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Agriculture Marketplace Wheat Crop Cycle",
+      "description": "Farm Code: AMF-2026-0004 | Name: Ananya Rao | Category: Agriculture Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Agriculture Marketplace Irrigation Schedule",
+      "description": "Farm Code: AMF-2026-0005 | Name: Kabir Singh | Category: Agriculture Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Agriculture Marketplace Soil Test Report",
+      "description": "Farm Code: AMF-2026-0006 | Name: Isha Nair | Category: Agriculture Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Agriculture Marketplace Dairy Batch",
+      "description": "Farm Code: AMF-2026-0007 | Name: Arjun Verma | Category: Agriculture Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Agriculture Marketplace Wheat Crop Cycle",
+      "description": "Farm Code: AMF-2026-0008 | Name: Meera Iyer | Category: Agriculture Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Agriculture Marketplace Irrigation Schedule",
+      "description": "Farm Code: AMF-2026-0009 | Name: Vivaan Joshi | Category: Agriculture Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Agriculture Marketplace Soil Test Report",
+      "description": "Farm Code: AMF-2026-0010 | Name: Sara Khan | Category: Agriculture Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Plan Crop Cycle",
+      "amount": 100,
+      "note": "Plan Crop Cycle for agriculture marketplace with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Field Activity",
+      "amount": 200,
+      "note": "Record Field Activity for agriculture marketplace with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Close Harvest Report",
+      "amount": 300,
+      "note": "Close Harvest Report for agriculture marketplace with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AgricultureMarketplaceFarm",
+      "plural": "Agriculture Marketplace Farms",
+      "route": "/agriculture-marketplace-farms",
+      "seed": [
+        {
+          "farmCode": "AMF-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Agriculture Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "location": "Pune",
+          "area": "Pune",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "farmCode": "AMF-2026-0002",
+          "name": "Diya Patel",
+          "category": "Agriculture Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "location": "Mumbai",
+          "area": "Mumbai",
+          "title": "Agriculture Marketplace Soil Test Report"
+        },
+        {
+          "farmCode": "AMF-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Agriculture Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "location": "Bengaluru",
+          "area": "Bengaluru",
+          "title": "Agriculture Marketplace Dairy Batch"
+        },
+        {
+          "farmCode": "AMF-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Agriculture Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "location": "Hyderabad",
+          "area": "Hyderabad",
+          "title": "Agriculture Marketplace Wheat Crop Cycle"
+        },
+        {
+          "farmCode": "AMF-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Agriculture Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "location": "Ahmedabad",
+          "area": "Ahmedabad",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "farmCode": "AMF-2026-0006",
+          "name": "Isha Nair",
+          "category": "Agriculture Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "location": "Jaipur",
+          "area": "Jaipur",
+          "title": "Agriculture Marketplace Soil Test Report"
+        },
+        {
+          "farmCode": "AMF-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Agriculture Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "location": "Chennai",
+          "area": "Chennai",
+          "title": "Agriculture Marketplace Dairy Batch"
+        },
+        {
+          "farmCode": "AMF-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Agriculture Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "location": "Kochi",
+          "area": "Kochi",
+          "title": "Agriculture Marketplace Wheat Crop Cycle"
+        },
+        {
+          "farmCode": "AMF-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Agriculture Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "location": "Indore",
+          "area": "Indore",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "farmCode": "AMF-2026-0010",
+          "name": "Sara Khan",
+          "category": "Agriculture Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "location": "Lucknow",
+          "area": "Lucknow",
+          "title": "Agriculture Marketplace Soil Test Report"
+        }
+      ]
+    },
+    {
+      "name": "AgricultureMarketplaceCrop",
+      "plural": "Agriculture Marketplace Crops",
+      "route": "/agriculture-marketplace-crops",
+      "seed": [
+        {
+          "cropCode": "AMC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Agriculture Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "season": "Pending",
+          "cropStage": "Active",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "cropCode": "AMC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Agriculture Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "season": "Approved",
+          "cropStage": "Pending Review",
+          "title": "Agriculture Marketplace Soil Test Report"
+        },
+        {
+          "cropCode": "AMC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Agriculture Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "season": "Closed",
+          "cropStage": "Approved",
+          "title": "Agriculture Marketplace Dairy Batch"
+        },
+        {
+          "cropCode": "AMC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Agriculture Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "season": "Active",
+          "cropStage": "In Progress",
+          "title": "Agriculture Marketplace Wheat Crop Cycle"
+        },
+        {
+          "cropCode": "AMC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Agriculture Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "season": "Pending",
+          "cropStage": "Closed",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "cropCode": "AMC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Agriculture Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "season": "Approved",
+          "cropStage": "Escalated",
+          "title": "Agriculture Marketplace Soil Test Report"
+        }
+      ]
+    },
+    {
+      "name": "AgricultureMarketplaceInputUsage",
+      "plural": "Agriculture Marketplace Input Usage",
+      "route": "/agriculture-marketplace-input-usage",
+      "seed": [
+        {
+          "inputUsageCode": "AMIU-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Agriculture Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "usageNo": "AMIU-2026-0001",
+          "inputType": "Agriculture Operations",
+          "quantity": 14,
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "inputUsageCode": "AMIU-2026-0002",
+          "name": "Diya Patel",
+          "category": "Agriculture Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "usageNo": "AMIU-2026-0002",
+          "inputType": "Agriculture Service",
+          "quantity": 21,
+          "title": "Agriculture Marketplace Soil Test Report"
+        },
+        {
+          "inputUsageCode": "AMIU-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Agriculture Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "usageNo": "AMIU-2026-0003",
+          "inputType": "Agriculture Review",
+          "quantity": 28,
+          "title": "Agriculture Marketplace Dairy Batch"
+        },
+        {
+          "inputUsageCode": "AMIU-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Agriculture Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "usageNo": "AMIU-2026-0004",
+          "inputType": "Agriculture Support",
+          "quantity": 35,
+          "title": "Agriculture Marketplace Wheat Crop Cycle"
+        },
+        {
+          "inputUsageCode": "AMIU-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Agriculture Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "usageNo": "AMIU-2026-0005",
+          "inputType": "Agriculture Operations",
+          "quantity": 42,
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "inputUsageCode": "AMIU-2026-0006",
+          "name": "Isha Nair",
+          "category": "Agriculture Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "usageNo": "AMIU-2026-0006",
+          "inputType": "Agriculture Service",
+          "quantity": 49,
+          "title": "Agriculture Marketplace Soil Test Report"
+        }
+      ]
+    },
+    {
+      "name": "AgricultureMarketplaceEquipment",
+      "plural": "Agriculture Marketplace Equipment",
+      "route": "/agriculture-marketplace-equipment",
+      "seed": [
+        {
+          "equipmentCode": "AME-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Agriculture Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "condition": "Pending",
+          "serviceDate": "2026-05-01",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "equipmentCode": "AME-2026-0002",
+          "name": "Diya Patel",
+          "category": "Agriculture Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "condition": "Approved",
+          "serviceDate": "2026-05-02",
+          "title": "Agriculture Marketplace Soil Test Report"
+        },
+        {
+          "equipmentCode": "AME-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Agriculture Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "condition": "Closed",
+          "serviceDate": "2026-05-03",
+          "title": "Agriculture Marketplace Dairy Batch"
+        },
+        {
+          "equipmentCode": "AME-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Agriculture Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "condition": "Active",
+          "serviceDate": "2026-05-04",
+          "title": "Agriculture Marketplace Wheat Crop Cycle"
+        },
+        {
+          "equipmentCode": "AME-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Agriculture Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "condition": "Pending",
+          "serviceDate": "2026-05-05",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "equipmentCode": "AME-2026-0006",
+          "name": "Isha Nair",
+          "category": "Agriculture Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "condition": "Approved",
+          "serviceDate": "2026-05-06",
+          "title": "Agriculture Marketplace Soil Test Report"
+        }
+      ]
+    },
+    {
+      "name": "AgricultureMarketplaceYieldReport",
+      "plural": "Agriculture Marketplace Yield Reports",
+      "route": "/agriculture-marketplace-yield-reports",
+      "seed": [
+        {
+          "yieldReportCode": "AMYR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Agriculture Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "reportNo": "AMYR-2026-0001",
+          "yieldQty": 14,
+          "harvestDate": "2026-05-01",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "yieldReportCode": "AMYR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Agriculture Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "reportNo": "AMYR-2026-0002",
+          "yieldQty": 21,
+          "harvestDate": "2026-05-02",
+          "title": "Agriculture Marketplace Soil Test Report"
+        },
+        {
+          "yieldReportCode": "AMYR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Agriculture Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "reportNo": "AMYR-2026-0003",
+          "yieldQty": 28,
+          "harvestDate": "2026-05-03",
+          "title": "Agriculture Marketplace Dairy Batch"
+        },
+        {
+          "yieldReportCode": "AMYR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Agriculture Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "reportNo": "AMYR-2026-0004",
+          "yieldQty": 35,
+          "harvestDate": "2026-05-04",
+          "title": "Agriculture Marketplace Wheat Crop Cycle"
+        },
+        {
+          "yieldReportCode": "AMYR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Agriculture Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "reportNo": "AMYR-2026-0005",
+          "yieldQty": 42,
+          "harvestDate": "2026-05-05",
+          "title": "Agriculture Marketplace Irrigation Schedule"
+        },
+        {
+          "yieldReportCode": "AMYR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Agriculture Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "reportNo": "AMYR-2026-0006",
+          "yieldQty": 49,
+          "harvestDate": "2026-05-06",
+          "title": "Agriculture Marketplace Soil Test Report"
+        }
+      ]
+    }
+  ]
+}
